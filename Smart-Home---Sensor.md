@@ -5,6 +5,7 @@
 <details>
 
 <summary>EDGE V2</summary>
+
 ```
 {
   "data": [
@@ -442,6 +443,7 @@
 <details>
 
 <summary>Threesixty 2023</summary>
+
 ```
 {
   "data": [
