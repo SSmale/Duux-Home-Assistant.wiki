@@ -65,6 +65,10 @@ I would be careful with the Mac address as there are some endpoints that give de
 
 For me, this is the output of my Duux Edge v2
 
+<details>
+
+<summary>Duux Edge v2 /sensor details</summary>
+
 ```
 {
   "data": [
@@ -119,12 +123,17 @@ For me, this is the output of my Duux Edge v2
   "errorMessage": null
 }
 ```
+</details>
 
 ## The 'Supported' Commands
 
 There is a GET endpoint called /smarthome/sensor that gives you the above data, plus a block for the commands the sensor supports.
 
 It has been my experience that this is not always accurate....
+
+<details>
+
+<summary>Duux Edge v2 /smarthome/sensor details</summary>
 
 ```
 {
@@ -556,3 +565,4 @@ It has been my experience that this is not always accurate....
   "errorMessage": null
 }
 ```
+</details>
