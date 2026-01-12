@@ -1,3 +1,6 @@
+# Examples from the /sensor endpoint
+
+## Duux Edge Heater v2
 ```
 {
   "data": [
