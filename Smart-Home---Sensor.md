@@ -1,6 +1,10 @@
 # Examples from the /smarthome/sensor endpoint
 
 ## Duux Edge Heater v2
+
+<details>
+
+<summary>EDGE V2</summary>
 ```
 {
   "data": [
@@ -431,3 +435,217 @@
   "errorMessage": null
 }
 ```
+
+</details>
+
+## DUUX Threesixty 2023
+<details>
+
+<summary>Threesixty 2023</summary>
+```
+{
+  "data": [
+    {
+      "id": 168313,
+      "type": "50",
+      "name": "DUUX.1.160603",
+      "displayName": null,
+      "owner": "storage",
+      "deviceId": "08:d1:f9:a4:2c:d8",
+      "sensorTypeId": 49,
+      "online": true,
+      "connectionUpdateDate": "2025-10-29T10:40:37.000Z",
+      "connectionType": "mqtt",
+      "sensorType": {
+        "fwVersion": "14.3.10",
+        "alexaDisplayCategories": "[\"THERMOSTAT\"]",
+        "name": "DUUX Threesixty 2023",
+        "description": "Threesixty 2023 heater",
+        "googleDeviceType": "action.devices.types.THERMOSTAT",
+        "id": 49,
+        "type": 50,
+        "Traits": [
+          {
+            "id": 1,
+            "commands": [
+              "tune set power {on}"
+            ],
+            "config": {
+              "unique_name": "OnOff",
+              "on": {
+                "requestStatusPath": "latestData.fullData.power",
+                "mapValue": {
+                  "valueMap": [
+                    {
+                      "match": true,
+                      "value": 1
+                    },
+                    {
+                      "match": false,
+                      "value": 0
+                    }
+                  ]
+                }
+              }
+            },
+            "name": "OnOff",
+            "queryOnly": 0,
+            "type": "command",
+            "settings": null
+          },
+          {
+            "id": 2,
+            "commands": [
+              "tune set sp {temperatureSetpoint}",
+              "tune set mode {heaterMode}"
+            ],
+            "config": {
+              "unique_name": "TemperatureSetting",
+              "temperatureSetpoint": {
+                "requestStatusPath": "latestData.fullData.sp"
+              },
+              "temperature": {
+                "requestStatusPath": "latestData.fullData.temp"
+              },
+              "heaterMode": {
+                "defaultReturnValue": "HEAT"
+              }
+            },
+            "name": "TemperatureSetting",
+            "queryOnly": 0,
+            "type": "command",
+            "settings": {
+              "temperatureStepCelsius": 1,
+              "thermostatTemperatureRange": {
+                "minThresholdCelsius": 18,
+                "maxThresholdCelsius": 30
+              },
+              "availableThermostatModes": [
+                "OFF",
+                "HEAT",
+                "ON"
+              ]
+            }
+          },
+          {
+            "id": 9,
+            "commands": [
+              "tune set mode {mode}"
+            ],
+            "config": {
+              "unique_name": "TempModesTrait",
+              "availableMode": {
+                "defaultReturnName": "temp_mode",
+                "defaultReturnSetting": "low",
+                "requestStatusPath": "latestData.fullData.mode"
+              },
+              "command_key": "mode"
+            },
+            "name": "Modes",
+            "queryOnly": 0,
+            "type": "command",
+            "settings": {
+              "availableModes": [
+                {
+                  "name": "temp_mode",
+                  "command_key": "mode",
+                  "name_values": [
+                    {
+                      "name_synonym": [
+                        "Temperature Mode",
+                        "Temp Mode"
+                      ],
+                      "lang": "en"
+                    },
+                    {
+                      "name_synonym": [
+                        "Modo Temperatura",
+                        "Temperatura"
+                      ],
+                      "lang": "es"
+                    }
+                  ],
+                  "settings": [
+                    {
+                      "setting_name": "high",
+                      "setting_value": "2",
+                      "setting_values": [
+                        {
+                          "setting_synonym": [
+                            "High"
+                          ],
+                          "lang": "en"
+                        },
+                        {
+                          "setting_synonym": [
+                            "Alta"
+                          ],
+                          "lang": "es"
+                        }
+                      ]
+                    },
+                    {
+                      "setting_name": "mid",
+                      "setting_value": "1",
+                      "setting_values": [
+                        {
+                          "setting_synonym": [
+                            "Mid"
+                          ],
+                          "lang": "en"
+                        },
+                        {
+                          "setting_synonym": [
+                            "Media"
+                          ],
+                          "lang": "es"
+                        }
+                      ]
+                    },
+                    {
+                      "setting_name": "low",
+                      "setting_value": "0",
+                      "setting_values": [
+                        {
+                          "setting_synonym": [
+                            "Low"
+                          ],
+                          "lang": "en"
+                        },
+                        {
+                          "setting_synonym": [
+                            "Baja"
+                          ],
+                          "lang": "es"
+                        }
+                      ]
+                    }
+                  ],
+                  "ordered": true
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "space": {
+        "name": null
+      },
+      "latestData": {
+        "deviceId": null,
+        "pluginName": null,
+        "pluginUid": null,
+        "data": null,
+        "fullData": null,
+        "scores": null,
+        "labels": null,
+        "latest": "0001-01-01T00:00:00"
+      }
+    }
+  ],
+  "errorMessage": null
+}
+
+```
+
+</details>
