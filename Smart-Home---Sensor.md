@@ -1,5 +1,15 @@
 # Examples from the /smarthome/sensor endpoint
 
+<!-- ## TEMPLATE
+<details>
+
+<summary>TEMPLATE</summary>
+
+```
+```
+
+</details> -->
+
 ## Duux Edge Heater v2
 
 <details>
@@ -648,6 +658,250 @@
   "errorMessage": null
 }
 
+```
+
+</details>
+
+## DUUX Beam Mini
+<details>
+
+<summary>Beam Mini</summary>
+
+```
+    {
+      "id": 39384,
+      "type": "25",
+      "name": "DUUX.1.33998",
+      "displayName": null,
+      "owner": "storage",
+      "deviceId": "**REDACTED**",
+      "sensorTypeId": 35,
+      "online": true,
+      "connectionUpdateDate": "2026-01-20T05:24:05.000Z",
+      "connectionType": "mqtt",
+      "sensorType": {
+        "fwVersion": "14.3.10",
+        "alexaDisplayCategories": "[\"OTHER\"]",
+        "name": "DUUX Beam Mini",
+        "description": "Beam Mini 3L humidifier",
+        "googleDeviceType": "action.devices.types.HUMIDIFIER",
+        "id": 35,
+        "type": 25,
+        "Traits": [
+          {
+            "id": 1,
+            "commands": [
+              "tune set power {on}"
+            ],
+            "config": {
+              "unique_name": "OnOff",
+              "on": {
+                "requestStatusPath": "latestData.fullData.power",
+                "mapValue": {
+                  "valueMap": [
+                    {
+                      "match": true,
+                      "value": 1
+                    },
+                    {
+                      "match": false,
+                      "value": 0
+                    }
+                  ]
+                }
+              }
+            },
+            "name": "OnOff",
+            "queryOnly": 0,
+            "type": "command",
+            "settings": {
+              "friendlyNames": [
+                {
+                  "lang": "en",
+                  "synonyms": [
+                    "Power",
+                    "Power Switch",
+                    "On Off"
+                  ]
+                },
+                {
+                  "lang": "es",
+                  "synonyms": [
+                    "Encendido",
+                    "Interruptor",
+                    "Encender Apagar"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": 3,
+            "commands": [
+              "tune set sp {humiditySetpoint}"
+            ],
+            "config": {
+              "unique_name": "HumiditySetting",
+              "humiditySetpoint": {
+                "requestStatusPath": "latestData.fullData.sp"
+              },
+              "humidity": {
+                "requestStatusPath": "latestData.fullData.hum"
+              }
+            },
+            "name": "HumiditySetting",
+            "queryOnly": 0,
+            "type": "command",
+            "settings": {
+              "precision": 1,
+              "humiditySetpointRange": {
+                "minPercent": 20,
+                "maxPercent": 80
+              }
+            }
+          }
+        ]
+      },
+      "space": {
+        "name": null
+      },
+      "latestData": {
+        "deviceId": "**REDACTED**",
+        "pluginName": "tune",
+        "pluginUid": "a6gwkcz1yvatuyxq",
+        "data": {
+          "temp": 14,
+          "hum": 53,
+          "tvoc": null,
+          "co2": null,
+          "pmn03": null,
+          "pmn05": null,
+          "pm1": null,
+          "pm2_5": null,
+          "pm0_3": null,
+          "pm0_5": null,
+          "pm10": null,
+          "time": "2026-01-21T15:14:43Z",
+          "sensor": "**REDACTED**",
+          "zt1": null,
+          "zt2": null,
+          "zt3": null,
+          "zt4": null,
+          "pluginName": "tune",
+          "pluginUid": "a6gwkcz1yvatuyxq"
+        },
+        "fullData": {
+          "time": "2026-01-21T15:14:43Z",
+          "1": null,
+          "10": null,
+          "101": null,
+          "103": null,
+          "11": null,
+          "12": null,
+          "13": null,
+          "14": null,
+          "15": null,
+          "16": null,
+          "18": null,
+          "19": null,
+          "2": null,
+          "20": null,
+          "21": null,
+          "22": null,
+          "24": null,
+          "3": null,
+          "4": null,
+          "5": null,
+          "6": null,
+          "7": null,
+          "9": null,
+          "aq": null,
+          "basel": null,
+          "batcha": null,
+          "batlvl": null,
+          "blow": null,
+          "co2": null,
+          "di1": null,
+          "di2": null,
+          "di3": null,
+          "dp1": null,
+          "dp2": null,
+          "dp3": null,
+          "dpr": null,
+          "dpt": null,
+          "dry": null,
+          "eco": null,
+          "eco2": null,
+          "err": 0,
+          "fan": null,
+          "filres": null,
+          "filter": null,
+          "heatin": null,
+          "horosc": null,
+          "hours": null,
+          "hum": 53,
+          "ion": null,
+          "laundr": null,
+          "led": null,
+          "lock": null,
+          "mode": 1,
+          "night": null,
+          "p03": null,
+          "pluginId": null,
+          "pluginName": "tune",
+          "pluginUid": "a6gwkcz1yvatuyxq",
+          "pm1": null,
+          "pm10": null,
+          "pm2_5": null,
+          "pmn03": null,
+          "pmn05": null,
+          "pmn1": null,
+          "pmn10": null,
+          "pmn25": null,
+          "pmn5": null,
+          "power": 1,
+          "ppm": null,
+          "pump": null,
+          "raw": null,
+          "sensor": "**REDACTED**",
+          "sleep": null,
+          "source": "Ingestor1",
+          "sp": 51,
+          "speed": 1,
+          "status": null,
+          "swing": null,
+          "t1": null,
+          "t10": null,
+          "t2": null,
+          "t3": null,
+          "t4": null,
+          "t5": null,
+          "t6": null,
+          "t7": null,
+          "t8": null,
+          "t9": null,
+          "temp": 14,
+          "tilt": null,
+          "timer": 0,
+          "timerr": null,
+          "timrm": null,
+          "tvoc": null,
+          "unit": null,
+          "verosc": null,
+          "wm": null,
+          "zt1": null,
+          "zt2": null,
+          "zt3": null,
+          "zt4": null,
+          "pm0_3": null,
+          "pm0_5": null
+        },
+        "scores": null,
+        "labels": null,
+        "latest": "2026-01-21T15:14:43"
+      }
+    }
+  ]
 ```
 
 </details>
