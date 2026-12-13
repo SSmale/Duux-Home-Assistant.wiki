@@ -32,7 +32,7 @@ When the response comes back, you want to copy everything that is in the token s
 
 ```
 {
-  "token": "Bearer eyJhBGcrOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InNzbWFsZTkzQGdtYWlsLmNvbSIsImV4cCI6MTc3NjAyMTExNCwiaWF0IjoxNzY4MjQ1MTE0fQ.WVwBB7jnFQT0HgYCYHqUn-JqtSltS-UwpOoHFXpgrck",
+  "token": "Bearer REDACTED",
   "refresh_token": null,
   "username": "MY EMAIL",
   "displayname": "Simon",
@@ -42,7 +42,7 @@ When the response comes back, you want to copy everything that is in the token s
 
 So for the example above, I want the following: 
 
-`Bearer eyJhBGcrOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InNzbWFsZTkzQGdtYWlsLmNvbSIsImV4cCI6MTc3NjAyMTExNCwiaWF0IjoxNzY4MjQ1MTE0fQ.WVwBB7jnFQT0HgYCYHqUn-JqtSltS-UwpOoHFXpgrck`
+`Bearer REDACTED`
 
 Click on the green Authorize button at the top of the page and paste the token in. 
 
