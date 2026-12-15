@@ -463,7 +463,7 @@
       "name": "DUUX.1.160603",
       "displayName": null,
       "owner": "storage",
-      "deviceId": "08:d1:f9:a4:2c:d8",
+      "deviceId": "REDACTED",
       "sensorTypeId": 49,
       "online": true,
       "connectionUpdateDate": "2025-10-29T10:40:37.000Z",
